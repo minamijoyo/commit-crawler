@@ -1,15 +1,26 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.3.6)
-    faraday (0.9.1)
-      multipart-post (>= 1.2, < 3)
-    multipart-post (2.0.0)
-    octokit (3.7.0)
-      sawyer (~> 0.6.0, >= 0.5.3)
-    sawyer (0.6.0)
-      addressable (~> 2.3.5)
-      faraday (~> 0.8, < 0.10)
+    addressable (2.9.0)
+      public_suffix (>= 2.0.2, < 8.0)
+    faraday (2.14.1)
+      faraday-net_http (>= 2.0, < 3.5)
+      json
+      logger
+    faraday-net_http (3.4.2)
+      net-http (~> 0.5)
+    json (2.19.3)
+    logger (1.7.0)
+    net-http (0.9.1)
+      uri (>= 0.11.1)
+    octokit (10.0.0)
+      faraday (>= 1, < 3)
+      sawyer (~> 0.9)
+    public_suffix (7.0.5)
+    sawyer (0.9.3)
+      addressable (>= 2.3.5)
+      faraday (>= 0.17.3, < 3)
+    uri (1.1.1)
 
 PLATFORMS
   ruby
